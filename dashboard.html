@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <h2>SMM Panel</h2>
+  <ul>
+    <li onclick="showSection('dashboard')">Dashboard</li>
+    <li onclick="showSection('orders')">Orders</li>
+    <li onclick="showSection('wallet')">Wallet</li>
+  </ul>
+</div>
+
+<div class="main">
+  <!-- Dashboard stats -->
+  <div id="dashboard-section">
+    <h1>Welcome to Your Panel</h1>
+    <p>Total Orders: <span id="total-orders">0</span></p>
+    <p>Wallet Balance: $<span id="balance">0</span></p>
+  </div>
+
+  <!-- Orders section -->
+  <div id="orders-section" style="display:none;">
+    <h2>Create Order</h2>
+    <input id="service" placeholder="Service Name">
+    <input id="link" placeholder="Link">
+    <input id="quantity" placeholder="Quantity">
+    <button onclick="createOrder()">Submit Order</button>
+
+    <h3>Orders List</h3>
+    <ul id="orders"></ul>
+  </div>
+
+  <!-- Wallet section -->
+  <div id="wallet-section" style="display:none;">
+    <h2>Wallet</h2>
+    <p>Balance: $<span id="wallet-balance">0</span></p>
+    <input id="add-amount" placeholder="Amount to Add">
+    <button onclick="addBalance()">Add Balance</button>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
